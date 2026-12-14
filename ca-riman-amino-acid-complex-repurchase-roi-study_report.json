@@ -858,5 +858,9 @@
       ],
       "conclusion": "Cette étude empirique confirme que le Complexe d'Aminoacides de RIMAN Skincare possède un fort potentiel sur le marché canadien, particulièrement pour ses capacités d'hydratation dans les climats froids. Bien que la texture et le parfum reçoivent de bonnes notes, la vitesse d'absorption et la valeur perçue face aux concurrents premium nécessitent une attention. Le NPS négatif (-9,5) signale un besoin urgent de convertir les utilisateurs passifs grâce à un contenu éducatif amélioré et des garanties d'inversion de risque. En ciblant les démographies à haute satisfaction telles que les professionnels aisés et les propriétaires de cliniques B2B, et en abordant l'obstacle universel de l''incertitude des résultats' avec la visualisation des données cliniques, RIMAN peut optimiser son entonnoir de conversion du démarrage au complet. Les ajustements stratégiques de prix sous le seuil de 120 CAD et l'accent mis sur la commodité de livraison automatique généreront probablement le ROI incrémental le plus élevé pour l'expansion régionale."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
