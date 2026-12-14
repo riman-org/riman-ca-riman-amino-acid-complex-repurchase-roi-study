@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-ca-riman-amino-acid-complex-repurchase-roi-study
+Description (323/350 chars): RIMAN Skincare & RIMAN R&D Ontology Amino Acid Complex (proprietary; 17 amino acids) (Canada): Clinical & Economic Evaluation of RIMAN Amino Acid Complex in the Canadian Market... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/ca-riman-amino-acid-complex-repurchase-roi-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/ca-riman-amino-acid-complex-repurchase-roi-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-ca-riman-amino-acid-complex-repurchase-roi-study
+GitHub Pages URL: https://riman-org.github.io/riman-ca-riman-amino-acid-complex-repurchase-roi-study/
